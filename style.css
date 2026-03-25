@@ -1,0 +1,83 @@
+/* Para generar CSS se debe respetar la siguiente sintaxis
+selector { propiedad: valor }
+ej: h1 { color:blue } */
+
+/* Se puede aplicar en el mismo html y se llama inline (peor practica de todas) */
+/* Lo recomendado es que sea en un archivo a parte con extension .css */
+
+
+/* Propiedades básicas: 
+
+-color
+-background color
+-font-size */
+
+/* El asterisco es para todos los elementos de la página */
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+/* al llamar a un control de tipo html lo heredan todos los de ese tipo de control */
+body {
+    background-color: lightgreen;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: red;
+    height: 100px;
+    width: 100%;
+    margin: 0px;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    border-bottom: 3px dashed black;
+    border-radius: 2cap;
+}
+
+nav {
+    background-color: lightblue;
+    height: 50px;
+    line-height: 30px;
+    border-bottom: 1px solid black;
+}
+
+nav ul li {
+    float: left;
+    list-style: none;
+    margin: 10px;
+}
+
+aside {
+    float: left;
+    width: 20%;
+    background-color: yellow;
+    min-width: 500px;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+/* Al usar # se puede apuntar a un id específico de un control html */
+#container {
+    width: 70%;
+    margin: 0px auto;
+    border: 1px solid black;
+}
+
+#content {
+    float: left;
+    width: 80%;
+    background-color: green;
+    min-height: 500px;
+}
+
+
+/* cuando empieza con un punto, estamos definiendo una clase CSS */
+.clearfix {
+    clear: both;
+}
